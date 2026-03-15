@@ -53,21 +53,21 @@ export default function LandingPage() {
             { text: "Order Now", href: "#contact" }
           ]}
           buttonAnimation="blur-reveal"
-          imageSrc="http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg?_wi=1"
           imageAlt="Delicious burger from Lavish Bite"
           mediaAnimation="slide-up"
           testimonials={[
             {
               name: "Ahmed Khan",              handle: "@ahmedkhan",              testimonial: "Best burgers in Toba Tek Singh! Fresh ingredients and quick service.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-woman-work_23-2149304146.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-woman-work_23-2149304146.jpg?_wi=1"
             },
             {
               name: "Fatima Ali",              handle: "@fatimali",              testimonial: "Family loves their pizza and fries. Highly recommended!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/crazy-young-man-with-table-happy-expression_1194-4633.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/crazy-young-man-with-table-happy-expression_1194-4633.jpg?_wi=1"
             },
             {
               name: "Usman Malik",              handle: "@usmanmalik",              testimonial: "Perfect spot for quick lunch. Affordable and delicious.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-business-woman-office_1398-6.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-business-woman-office_1398-6.jpg?_wi=1"
             }
           ]}
           testimonialRotationInterval={5000}
@@ -97,7 +97,7 @@ export default function LandingPage() {
               title: "Comfortable Environment",              description: "Welcoming dine-in space perfect for families and friends",              icon: Home
             }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/group-friends-fast-food-restaurant-eating-cheeseburgers_23-2148718872.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/group-friends-fast-food-restaurant-eating-cheeseburgers_23-2148718872.jpg?_wi=1"
           imageAlt="Lavish Bite restaurant interior"
           mediaAnimation="slide-up"
           textboxLayout="split"
@@ -123,13 +123,13 @@ export default function LandingPage() {
           carouselMode="buttons"
           products={[
             {
-              id: "zinger-burger",              name: "Zinger Burger",              price: "Rs. 350",              imageSrc: "http://img.b2bpic.net/free-photo/selective-focus-big-burger-cooked-cafe-staying-plate_7502-9267.jpg",              imageAlt: "Crispy Zinger Burger"
+              id: "zinger-burger",              name: "Zinger Burger",              price: "Rs. 350",              imageSrc: "http://img.b2bpic.net/free-photo/selective-focus-big-burger-cooked-cafe-staying-plate_7502-9267.jpg?_wi=1",              imageAlt: "Crispy Zinger Burger"
             },
             {
-              id: "chicken-pizza",              name: "Chicken Pizza",              price: "Rs. 550",              imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-sausage-corn-beans-shrimp-bacon-wooden-plate_1150-27088.jpg",              imageAlt: "Fresh Chicken Pizza"
+              id: "chicken-pizza",              name: "Chicken Pizza",              price: "Rs. 550",              imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-sausage-corn-beans-shrimp-bacon-wooden-plate_1150-27088.jpg?_wi=1",              imageAlt: "Fresh Chicken Pizza"
             },
             {
-              id: "french-fries",              name: "French Fries",              price: "Rs. 150",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-eating-delicious-dish-poutine_23-2149486038.jpg",              imageAlt: "Golden Crispy French Fries"
+              id: "french-fries",              name: "French Fries",              price: "Rs. 150",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-eating-delicious-dish-poutine_23-2149486038.jpg?_wi=1",              imageAlt: "Golden Crispy French Fries"
             }
           ]}
         />
@@ -151,10 +151,10 @@ export default function LandingPage() {
               title: "Fresh & Delicious Food",              description: "Quality ingredients prepared fresh daily for maximum flavor and nutrition",              icon: Sparkles,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg",                  imageAlt: "Fresh ingredients"
+                  imageSrc: "http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg?_wi=2",                  imageAlt: "Fresh ingredients"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-sausage-corn-beans-shrimp-bacon-wooden-plate_1150-27088.jpg",                  imageAlt: "Quality meals"
+                  imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-sausage-corn-beans-shrimp-bacon-wooden-plate_1150-27088.jpg?_wi=2",                  imageAlt: "Quality meals"
                 }
               ]
             },
@@ -162,10 +162,10 @@ export default function LandingPage() {
               title: "Affordable Prices",              description: "Premium quality food at prices that won't break your budget",              icon: DollarSign,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-eating-delicious-dish-poutine_23-2149486038.jpg",                  imageAlt: "Value meals"
+                  imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-eating-delicious-dish-poutine_23-2149486038.jpg?_wi=2",                  imageAlt: "Value meals"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/selective-focus-big-burger-cooked-cafe-staying-plate_7502-9267.jpg",                  imageAlt: "Budget-friendly options"
+                  imageSrc: "http://img.b2bpic.net/free-photo/selective-focus-big-burger-cooked-cafe-staying-plate_7502-9267.jpg?_wi=2",                  imageAlt: "Budget-friendly options"
                 }
               ]
             },
@@ -173,10 +173,10 @@ export default function LandingPage() {
               title: "Fast & Friendly Service",              description: "Quick service without compromising on hospitality and care",              icon: Zap,
               mediaItems: [
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/group-friends-fast-food-restaurant-eating-cheeseburgers_23-2148718872.jpg",                  imageAlt: "Service excellence"
+                  imageSrc: "http://img.b2bpic.net/free-photo/group-friends-fast-food-restaurant-eating-cheeseburgers_23-2148718872.jpg?_wi=2",                  imageAlt: "Service excellence"
                 },
                 {
-                  imageSrc: "http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg",                  imageAlt: "Quick preparation"
+                  imageSrc: "http://img.b2bpic.net/free-photo/black-burger-with-beef-tomato-bell-peppers-lettuce-pickled-cucumber_140725-5733.jpg?_wi=3",                  imageAlt: "Quick preparation"
                 }
               ]
             }
@@ -212,15 +212,15 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Sarah Ahmed",              handle: "@sarahahmed",              testimonial: "Absolutely love their burgers! Fresh, juicy, and perfectly seasoned. The service is super quick even during rush hours.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-woman-work_23-2149304146.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-happy-woman-work_23-2149304146.jpg?_wi=2"
             },
             {
               id: "2",              name: "Hassan Khan",              handle: "@hassankhan",              testimonial: "Best pizza in town! The cheese melts perfectly and the crust is crispy. Highly recommend for family dinners.",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/crazy-young-man-with-table-happy-expression_1194-4633.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/crazy-young-man-with-table-happy-expression_1194-4633.jpg?_wi=2"
             },
             {
               id: "3",              name: "Aisha Malik",              handle: "@aishamalik",              testimonial: "Great place for quick lunch breaks. The food is delicious and affordable. My go-to spot for fast food!",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-business-woman-office_1398-6.jpg"
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-business-woman-office_1398-6.jpg?_wi=2"
             },
             {
               id: "4",              name: "Bilal Raza",              handle: "@bilalraza",              testimonial: "Visited with my family last weekend. Amazing experience! Comfortable seating and friendly staff. Will definitely come back.",              rating: 5,
