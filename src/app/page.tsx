@@ -186,7 +186,7 @@ export default function LandingPage() {
 
       <div id="location" data-section="location">
         <ContactText
-          text="📍 Lavish Bite, Jhang–Toba Tek Singh Road, Near Degree College for Boys, Toba Tek Singh, Punjab, Pakistan\n\n⏰ Opening Hours: 11:00 AM – Late Night\n\n📞 Phone: +92 328 5500443\n\nVisit us today for the best fast food experience in Toba Tek Singh!"
+          text="📍 Lavish Bite, Jhang–Toba Tek Singh Road, Near Degree College for Boys, Toba Tek Singh, Punjab, Pakistan ⏰ Opening Hours: 11:00 AM – Late Night 📞 Phone: +92 328 5500443 Visit us today for the best fast food experience in Toba Tek Singh!"
           animationType="entrance-slide"
           buttons={[
             { text: "Call Us", href: "tel:+923285500443" },
